@@ -1,6 +1,8 @@
 # First Step
 Build BloodhoudHelper project and add a reference to BloodhoundHelper.dll.
 
+You can use the ExampleWebApp in the repository or the guide below to get started!
+
 # Attributes
 Decorate your classes with the data attributes for the data you would like to be returned using the [documentation here.](https://github.com/flower189/BloodhoundHelper/wiki/Attributes)
 
